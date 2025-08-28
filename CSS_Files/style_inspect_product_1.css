@@ -1,0 +1,52 @@
+
+/* CSS Product 1*/
+.product-1{
+    width: 500px;
+    height: 500px;
+    margin-left: 300px;
+    margin-top: 30px;
+    position: relative;
+}
+
+.product-1 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 0 0;
+}
+
+.product-1:hover{
+    cursor: zoom-in;
+}
+
+/* Variablen in CSS setzen: --zoom-x , --zoom-y */
+:root{
+    --url: url(../images/product_images/nahaufnahme-von-futuristischen-sneakers_23-2151005654.jpg);
+    --zoom-x: 0%; 
+    --zoom-y: 0%;
+    --display: none;
+}
+
+.product-1::after{
+    display: var(--display);
+    content: '';
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    background-image: var(--url);
+    background-size: 200%;
+    background-position: var(--zoom-x) var(--zoom-y);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/*.img-1 img{
+    width: 100px;
+    height: 100px;
+}
+
+.img-1 img:hover{
+    cursor: pointer;
+}*/
+

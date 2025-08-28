@@ -1,0 +1,278 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+/*Home section*/
+.home{
+    background: url(./images/product_images/nahaufnahmefrau-die-ihre-schnuersenkel-bindet_23-2148785544.jpg);
+    height: 600px;
+}
+
+@keyframes animate_home_text{
+    0%{
+       font-size: 30px;
+    }
+    50%{
+      font-size: 50px;
+      box-shadow: 0 0 25px palevioletred,
+                0 0 50px palevioletred,
+                0 0 150px palevioletred,
+                0 0 250px palevioletred;
+    }
+    100%{
+      font-size: 70px;
+      box-shadow: 0 0 25px darkmagenta,
+                0 0 50px darkmagenta,
+                0 0 150px darkmagenta,
+                0 0 250px darkmagenta;
+    }
+}
+
+.home-text h1{
+    position: absolute;
+    margin-top: 80px;
+    margin-left: 50px;
+    font-size: 30px;
+    font-weight: 600;
+    color: pink;
+
+    transition: all .50s ease;
+    animation: animate_home_text;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-fill-mode: forwards;
+}
+
+.home-text span{
+    margin-left: 20px;
+    font-size: 30px;
+    font-weight: 800;
+    color: orange;
+}
+
+/*Home section 2*/
+.home-2{
+    background: whitesmoke;
+}
+
+.home-2-products{
+    display: grid;
+    grid-template-columns: 500px 500px 500px;
+    align-items: center;
+}
+
+.home-2-product{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 35px;
+}
+
+.home-2-product img{
+   width: 300px;
+   height: 300px;
+   border-radius: 30px;
+   border: 1px solid black;
+   margin: 80px;
+   box-shadow: -3px 3px 5px black;
+   transition: .80s ease;
+   cursor: pointer;
+   transform-style: preserve-3d;
+   /*inset:  8px;*/
+}
+
+.home-2-product img:hover{
+    transform: rotate3d(1,1,0,30deg);
+}
+
+.home-2-text{
+    margin-top: 50px;
+    font-size: 30px;
+    font-weight: 600;
+    color: black;
+}
+
+.home-2-product-btn{
+    position: absolute;
+    color: black;
+    text-align: center;
+    padding-top: 12px;
+    border-radius: 10px;
+    border: 1px solid black;
+    margin-right: 30px;
+    margin-top: 480px;
+    font-size: 18px;
+    font-weight: 500;
+    width: 110px;
+    height: 35px;
+    text-decoration: none;
+    background-color: white;
+    cursor: pointer;
+}
+
+.home-2-product-btn:hover{
+    background: black;
+    color: white;
+}
+
+/*Home section 3*/
+.home-3{
+    display: flex;
+}
+
+@keyframes move_1{
+    from{
+      left: -500px;
+    }
+    to{
+      left: 0;
+    }
+}
+
+.home-3-text{
+    margin-top: 150px;
+    margin-left: 200px;
+    font-size: 33px;
+    font-weight: 600;
+    color: blueviolet;
+    position: absolute;
+    left: -500px;
+
+    animation: move_1;
+    animation-duration: 3.5s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+    /*animation-timeline: scroll();*/
+}
+
+@keyframes move_2{
+    from{
+      left: -500px;
+    }
+    to{
+      left: 0;
+    }
+}
+
+.home-3 h3{
+    margin-top: 5px;
+    margin-left: 200px;
+    font-size: 27px;
+    font-weight: 400;
+    color: red;
+    position: relative;
+    bottom: -200px;
+    left: -500px;
+
+    animation: move_2;
+    animation-duration: 4s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+}
+
+@keyframes move_3{
+    from{
+      right: -1200px;
+      opacity: 0;
+      scale: 0.4;
+    }
+    to{
+      right: 0;
+      opacity: 1;
+      scale: 1;
+    }
+}
+
+.home-3-img img{
+    position: relative;
+    width: 800px;
+    height: 500px;
+    transition: all 1s ease;
+    margin-left: 150px;
+    margin-top: 150px;
+    right: -1200px;
+
+    animation: move_3 5s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+    animation-fill-mode: forwards;
+    animation-iteration-count: 1;
+    /*animation-duration: 3.5s;*/
+}
+
+/* Arrow button*/
+#arrow-btn-scroll-top{
+   width: 70px;
+   height: 70px;
+   border-radius: 50%;
+   border: 1px solid black;
+   text-align: center;
+   font-size: 17px;
+   align-items: center;
+   color: black;
+   background: black;
+   right: 30px;
+   bottom: 30px;
+   position: fixed;
+   cursor: pointer;
+   display: none;
+   transition: all 2s ease;
+   color: white;
+}
+
+#arrow-btn-scroll-top:hover{
+  background: deeppink;
+  box-shadow: 0 0 5px deeppink,
+            0 0 25px deeppink,
+            0 0 50px deeppink,
+            0 0 70px deeppink;
+}
+
+/*Home section 4*/
+
+/*@keyframes animate{
+    0%{
+        transform: perspective(1000px) rotateX(0deg);
+    }
+    100%{
+        transform: perspective(1000px) rotateX(360deg);
+    }
+    
+}
+
+.home-4{
+    background: black;
+    height: 700px;
+}
+
+.box{
+    position: relative;
+    display: flex;
+    width: 200px;
+    height: 200px;
+    transform-style: preserve-3d;
+    animation: animate 20s linear infinite;
+    left: 300px;
+    top: 300px;
+}
+
+.box span{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transform-origin: center;
+    transform-style: preserve-3d;
+    transform: rotateX(calc(var(--i) * 45deg)) translateZ(300px);
+}
+
+.box span img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+}*/
